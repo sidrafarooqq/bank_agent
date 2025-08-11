@@ -113,7 +113,7 @@ async def output_bank_guardrail(
 
 # ----------------- Authentication Function -----------------
 def check_user(ctx: RunContextWrapper[Account], agent=Agent) -> bool:
-    if ctx.context.user_name == "Ramisa" and ctx.context.user_id == 1234:
+    if ctx.context.user_name == "Sidra" and ctx.context.user_id == 1234:
         return True
     else:
         return False
